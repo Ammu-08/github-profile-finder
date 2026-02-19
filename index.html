@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🔍 GitHub Finder</h1>
+            <button id="darkModeToggle" class="btn-dark-mode">🌙</button>
+        </header>
+        
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" id="searchInput" class="search-input" placeholder="Try: torvalds, gaearon, tj, sindresorhus">
+            <button id="searchBtn" class="btn-search">Search</button>
+        </div>
+        
+        <!-- Loader -->
+        <div id="loader" class="loader">
+            <div class="spinner"></div>
+            <p>Loading profile...</p>
+        </div>
+        
+        <!-- Error Message -->
+        <div id="errorMsg" class="error-msg"></div>
+        
+        <!-- Profile Card -->
+        <div id="profileCard" class="profile-card"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
